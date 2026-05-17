@@ -1,0 +1,38 @@
+[project]
+name = "freecad-pip-installer"
+dynamic = ["version"]
+description = "Install/Update pypi packages by pip"
+readme = "README.md"
+license = "LGPL-2.1-or-later"
+requires-python = ">=3.10"
+
+license-files = [
+    "LICENSE-Code",
+    "LICENSE-Assets"
+]
+
+maintainers = [
+    {name = "Frank David Martínez M.", email = "mnesarco@gmail.com"},
+]
+
+[dependency-groups]
+dev = [
+    "PySide6",
+    "ruff",
+    "codespell",
+    "freecad-stubs",
+]
+
+[project.urls]
+source = "https://github.com/mnesarco/PipInstaller"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.version]
+path = "freecad/pip_installer/version.py"
+
+[tool.hatch.build.targets.wheel]
+packages = ["freecad"]
+

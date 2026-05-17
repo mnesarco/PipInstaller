@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<package format="1" xmlns="https://wiki.freecad.org/Package_Metadata">
+
+    <name>PipInstaller</name>
+    <description>Install/Update pypi packages by pip</description>
+    <version>0.1.0</version>
+    <date>2026-05-16</date>
+
+    <freecadmin>1.0.0</freecadmin>
+    <pythonmin>3.10</pythonmin>
+
+    <maintainer email="mnesarco@gmail.com">Frank David Martínez M.</maintainer>
+    <author>Frank David Martínez M.</author>
+
+    <license file="LICENSE-Code">LGPL-2.1-or-later</license>
+    <license file="LICENSE-Assets">CC-BY-SA-4.0</license>
+
+    <icon>freecad/pip_installer/resources/icons/PipInstaller.svg</icon>
+
+    <url type="repository" branch="main">https://github.com/mnesarco/PipInstaller</url>
+    <url type="documentation">https://github.com/mnesarco/PipInstaller/tree/main/freecad/pip_installer/resources/docs/</url>
+    <url type="bugtracker">https://github.com/mnesarco/PipInstaller/issues/</url>
+    <url type="readme">https://github.com/mnesarco/PipInstaller/refs/heads/main/freecad/pip_installer/resources/docs/Overview.md</url>
+
+    <content>
+        <other/>
+    </content>
+
+</package>
